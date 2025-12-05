@@ -8,5 +8,5 @@ Understanding the concept of Devops
 - Ansible
 - Cloud(Azure & AWS)
 
-[Docker Architecture](url)
+
 
